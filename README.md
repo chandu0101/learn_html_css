@@ -20,3 +20,5 @@
 
 
 https://developer.chrome.com/blog/modern-web-guidance-v1
+
+https://colinhacks.com/essays/typescript-content-mappers
